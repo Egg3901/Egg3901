@@ -14,7 +14,6 @@ docs at [docs.lakesidegames.net](https://docs.lakesidegames.net).
 | Project | What it is |
 | --- | --- |
 | [**AHDGame**](https://github.com/Egg3901/AHDGame) | A House Divided. Persistent political MMO. Elections across seven electoral systems, full bill lifecycles, corporations competing for market share, central banks with rate corridors, per-country currencies, and a double-entry ledger reconciling all of it every turn. 24 countries in the world economy, hourly turns, 120+ turn phases. |
-| [**metroforge-native**](https://github.com/Egg3901/metroforge-native) | MetroForge. Alpha 3D transit builder in Rust and Bevy. Lay track through ten real American cities at real scale. A demand model estimates ridership stop by stop, so a line only works if it goes where people travel. Simulation is in-process Rust. |
 | [**ahd-sim**](https://github.com/Egg3901/ahd-sim) | Electioneer. Turn-based campaign simulator. 34 historical elections across six countries. You get a budget, a staff, and eleven actions a week. Spend them well until election night. Play at [lakesidegames.net/games/electioneer](https://lakesidegames.net/games/electioneer/). |
 | [**grand-century**](https://github.com/Egg3901/grand-century) | Grand Century. Single-player browser grand strategy in the spirit of Victoria 2: take a nation in 1836 through a century of industry, reform, and conquest, on a world whose population and markets move without you. |
 | [**Rialto**](https://lakesidegames.net/games/rialto/) | Tidal city builder, free in the browser. Build a canal town in a lagoon. Low water exposes flats you can build on. High water floods anything built too low. Source is not public. |
@@ -31,7 +30,6 @@ Read them, learn from them, run them yourself. Do not sell them.
 | --- | --- |
 | [**AHDClient**](https://github.com/Egg3901/AHDClient) | Native A House Divided client. Desktop (Windows, macOS, Linux) opens live multiplayer and runs the whole game locally for singleplayer. Android and iOS open the live game in-app, with briefing widgets. |
 | [**ahd-docs**](https://github.com/Egg3901/ahd-docs) | Public design and engineering documentation for A House Divided, published at [docs.lakesidegames.net](https://docs.lakesidegames.net). |
-| [**metroforge**](https://github.com/Egg3901/metroforge) | Storefront and download page for MetroForge. |
 | [**adhd-bot**](https://github.com/Egg3901/adhd-bot) | Discord companion for A House Divided: look up politicians, track elections, read in-game news. |
 
 ### Stack
@@ -41,7 +39,7 @@ Read them, learn from them, run them yourself. Do not sell them.
 as a separate cron workload. The smaller games are React and Vite over a pure TypeScript
 engine with no DOM dependencies, which keeps them testable and runnable headless.
 
-**Systems and clients.** Rust and Bevy for MetroForge. Tauri for the A House Divided
+**Systems and clients.** Tauri for the A House Divided
 desktop client, with Android and iOS shells in the same repo. Rust again for internal
 services where a long-running process beats a request handler.
 
@@ -56,7 +54,7 @@ promotion pipeline of development to staging to production.
 
 A House Divided is live. The native client is [AHDClient](https://github.com/Egg3901/AHDClient):
 desktop multiplayer and local singleplayer, plus Android and iOS for the live game.
-MetroForge is in alpha. Grand Century and Ink & Influence are still in development.
+Grand Century and Ink & Influence are still in development.
 Verdigris and Rialto are playable in the browser.
 
 ### Older work
